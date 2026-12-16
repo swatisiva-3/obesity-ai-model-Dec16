@@ -1,0 +1,3 @@
+# data_config.yaml
+# DATA_ROOT from env DTWIN_DATA_ROOT; years; file names per year; registry era (A 2015-2019, B 2020-2024); NHANES cycles/files.
+# STATUS: stub - fill in values here, not in code.

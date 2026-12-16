@@ -1,0 +1,3 @@
+# scoring_config.yaml
+# Variables per domain; severity code tables; clinical weights; domain weights (25% each); severity cap 100.
+# STATUS: stub - fill in values here, not in code.
