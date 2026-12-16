@@ -1,0 +1,15 @@
+pandas
+numpy
+scikit-learn
+xgboost
+torch
+optuna
+shap
+umap-learn
+phenograph
+pyarrow
+matplotlib
+pyyaml
+pytest
+openpyxl
+scipy
